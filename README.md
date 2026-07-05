@@ -28,10 +28,6 @@ This project focuses on recreating a modern website layout while practicing core
 - Working with nested layouts
 - Organizing CSS and project assets
 
-## Preview
-
-Add a screenshot of the project here.
-
 ## Author
 
 **Thazneem Nooha**
